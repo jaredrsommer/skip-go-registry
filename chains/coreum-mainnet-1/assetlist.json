@@ -4,11 +4,64 @@
   "assets": [
     {
       "asset_type": "cosmos",
+      "name": "Coreum",
+      "symbol": "COREUM",
+      "denom": "ucore",
+      "decimals": 6,
+      "logo_uri": "https://raw.githubusercontent.com/cosmos/chain-registry/master/coreum/images/coreum.png",
+      "coingecko_id": "coreum"
+    },
+    {
+      "asset_type": "cosmos",
       "name": "Ripple",
-      "symbol": "XRP.coreum",
+      "symbol": "XRP",
       "denom": "drop-core1zhs909jp9yktml6qqx9f0ptcq2xnhhj99cja03j3lfcsp2pgm86studdrz",
+      "decimals": 6,
+      "logo_uri": "https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/xrpl/images/xrp.png",
       "coingecko_id": "ripple",
       "recommended_symbol": "XRP.coreum"
+    },
+    {
+      "asset_type": "cosmos",
+      "name": "Solo",
+      "symbol": "SOLO",
+      "denom": "xrpl11278ecf9e-core1zhs909jp9yktml6qqx9f0ptcq2xnhhj99cja03j3lfcsp2pgm86studdrz",
+      "decimals": 15,
+      "logo_uri": "https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/xrpl/images/solo.png"
+    },
+    {
+      "asset_type": "cosmos",
+      "name": "RLUSD",
+      "symbol": "RLUSD",
+      "denom": "xrpl570c00a604-core1zhs909jp9yktml6qqx9f0ptcq2xnhhj99cja03j3lfcsp2pgm86studdrz",
+      "decimals": 15,
+      "logo_uri": "https://raw.githubusercontent.com/cosmos/chain-registry/master/_non-cosmos/xrpl/images/rlusd.png"
+    },
+    {
+      "asset_type": "cosmos",
+      "name": "Sara",
+      "symbol": "SARA",
+      "denom": "usara-core1r9gc0rnxnzpq33u82f44aufgdwvyxv4wyepyck98m9v2pxua6naqr8h03z",
+      "decimals": 6,
+      "logo_uri": "https://raw.githubusercontent.com/cosmos/chain-registry/master/coreum/images/sara.png",
+      "coingecko_id": "pulsara"
+    },
+    {
+      "asset_type": "cosmos",
+      "name": "liCORE",
+      "symbol": "LICORE",
+      "denom": "ulicore-core13gza3msdh8hegqxhgezll9quucsr63s0gp43k274xwt66k4e8pmq5zpnm9",
+      "decimals": 6,
+      "logo_uri": "https://raw.githubusercontent.com/cosmos/chain-registry/master/coreum/images/licore.png",
+      "coingecko_id": "licore"
+    },
+    {
+      "asset_type": "cosmos",
+      "name": "Coreum Community DAO Token",
+      "symbol": "CCD",
+      "denom": "uccd-core1hnwd78wappjmgygyzr9mwspm7uzytrkcp9pfvv",
+      "decimals": 6,
+      "logo_uri": "https://raw.githubusercontent.com/cosmos/chain-registry/master/coreum/images/ccd.png"
     }
   ]
 }
